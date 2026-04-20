@@ -1,0 +1,78 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+psycopg2-binary
+python-dotenv
+python-jose
+passlib[bcrypt]
+python-multipart
+pydantic
+pydantic-settings
+email-validator
+
+
+
+
+
+
+
+
+
+
+
+
+# PHASE 1 → Project Setup + Folder Structure
+#     ↓
+# PHASE 2 → Database Connection + Config + Security
+#     ↓
+# PHASE 3 → User Model + Base Model
+#     ↓
+# PHASE 4 → Register API + Login API + JWT Auth
+#     ↓
+# PHASE 5 → Profile API + Forgot Password + Refresh Token
+#     ↓
+# PHASE 6 → RBAC System
+#         ├── Role Model
+#         ├── Permission Model
+#         ├── UserRole Mapping
+#         ├── RolePermission Mapping
+#         └── Role Checker Dependency
+#     ↓
+# PHASE 7 → Admin Protected APIs
+#     ↓
+# PHASE 8 → Category APIs
+#     ↓
+# PHASE 9 → Product CRUD APIs
+#     ↓
+# PHASE 10 → Product Search + Filters + Pagination
+#     ↓
+# PHASE 11 → Cart APIs
+#     ↓
+# PHASE 12 → Wishlist APIs
+#     ↓
+# PHASE 13 → Address APIs
+#     ↓
+# PHASE 14 → Order APIs
+#     ↓
+# PHASE 15 → Payment Integration
+#     ↓
+# PHASE 16 → Coupons + Discounts
+#     ↓
+# PHASE 17 → Admin Dashboard APIs
+#     ↓
+# PHASE 18 → Testing
+#     ↓
+# PHASE 19 → Docker + Deployment
+#     ↓
+# PHASE 20 → Production Optimization
+
+
+# FIRST:
+# Authentication + RBAC
+
+# THEN:
+# Products + Orders + Payments
+
+# LAST:
+# Deployment + Optimization
