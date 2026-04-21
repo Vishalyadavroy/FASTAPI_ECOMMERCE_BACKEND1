@@ -58,3 +58,7 @@ class UserRole(BaseModel):                  # role base model RBAC
     role: str  # "admin", "customer", "seller" 
 
 
+
+
+class nothing(BaseModel):
+    pass
