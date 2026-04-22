@@ -33,6 +33,7 @@ class pronductimage(BaseModel):  # model for product image response
     class Config:
         from_attributes = True
 
+
 class ProductListResponse(BaseModel):  # model for list of products response
     products: List[ProductResponse]
     total: int
