@@ -7,3 +7,7 @@ class UserRegister(BaseModel):
     username:Optional[str] = None
     email: EmailStr
     password:str
+
+
+class UpdateUserStatusSchema(BaseModel):
+    is_active:bool
